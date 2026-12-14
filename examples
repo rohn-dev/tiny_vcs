@@ -1,0 +1,18 @@
+echo "My second file" > notes.txt
+../mygit.exe add notes.txt
+../mygit.exe commit -m "Add notes"
+../mygit.exe log
+
+
+
+
+
+
+printf "Next: add a status command\n" > ideas.txt
+../mygit.exe add ideas.txt
+../mygit.exe commit -m "Add a project idea"
+../mygit.exe log
+
+
+
+
